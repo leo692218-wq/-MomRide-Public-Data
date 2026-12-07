@@ -3,55 +3,6 @@
   "origin": "Taiwan Railways official daily XML",
   "source_files": [
     {
-      "date": "2026-11-30",
-      "file": "20261130.xml",
-      "sha256": "ef6c1f395990db0bfac420b1d8a6a11a3e1b6f4e239e106d7191046bb0f62334",
-      "trips": 912,
-      "stops": 21120
-    },
-    {
-      "date": "2026-12-01",
-      "file": "20261201.xml",
-      "sha256": "e07da5e423b9043152285129168976e3653d002f0858b3ab70390e0b6f105d58",
-      "trips": 906,
-      "stops": 21013
-    },
-    {
-      "date": "2026-12-02",
-      "file": "20261202.xml",
-      "sha256": "e7f4f5bcbe74d5727981606e02249ff77140d3b659bf768818fe589f42e07ed3",
-      "trips": 906,
-      "stops": 21015
-    },
-    {
-      "date": "2026-12-03",
-      "file": "20261203.xml",
-      "sha256": "920249c920afe97c329cb3784d152efb927112468d02a3e18165ec6db1a0f4a6",
-      "trips": 908,
-      "stops": 21022
-    },
-    {
-      "date": "2026-12-04",
-      "file": "20261204.xml",
-      "sha256": "87830217f16d429bea61d8effcc680859e6a1d4ac933e9d23533bf8888788ce6",
-      "trips": 928,
-      "stops": 21308
-    },
-    {
-      "date": "2026-12-05",
-      "file": "20261205.xml",
-      "sha256": "dc2f514932a24732e91fc9b6de003ede38760fc1bbc3dcb994669befbe275570",
-      "trips": 917,
-      "stops": 21097
-    },
-    {
-      "date": "2026-12-06",
-      "file": "20261206.xml",
-      "sha256": "f749d77482a901d71df151270066a86eafa9a854303ae1dd8f90fe2547a25b04",
-      "trips": 930,
-      "stops": 21262
-    },
-    {
       "date": "2026-12-07",
       "file": "20261207.xml",
       "sha256": "50ee7c261e8c7dcde8279fc04ac415c275de72aceef89743dab58881df00acfc",
@@ -89,72 +40,72 @@
     {
       "date": "2026-12-12",
       "file": "20261212.xml",
-      "sha256": "9be8bad04b0d620a7fac5c02f8dd8fa2b59232bde4c69337d6186c328a7343c9",
-      "trips": 916,
-      "stops": 21010
+      "sha256": "c2fec51ed5f750f549e3e37a138a17cf011991c778d0e62e3b07f4539305714e",
+      "trips": 917,
+      "stops": 21013
     },
     {
       "date": "2026-12-13",
       "file": "20261213.xml",
-      "sha256": "212fa5bd6edd031f6b77e814f8e8bd099602c90812b929fa8ccdff3f3d2f78cf",
-      "trips": 925,
-      "stops": 21158
+      "sha256": "1a53d17ff850c88b4e967bfa940f811bf98b6b806cf206361c8d78fdd106f4df",
+      "trips": 927,
+      "stops": 21163
     },
     {
       "date": "2026-12-14",
       "file": "20261214.xml",
-      "sha256": "abb176660f1fd7434479d2b845bad4005e74406190691889a19dcb8b871248af",
-      "trips": 910,
-      "stops": 21075
+      "sha256": "0a4675b5062597568280934d2173c8181e27c06c513633aec1552db70d506de2",
+      "trips": 911,
+      "stops": 21080
     },
     {
       "date": "2026-12-15",
       "file": "20261215.xml",
-      "sha256": "0abe853629d29a09c15dada304b24cb741af2497dd8aec547f8294a996ae0a43",
-      "trips": 905,
-      "stops": 21011
+      "sha256": "c80623fdee57c074a5cafa1063cfabdcbbdbf0d998b16e9f1c4f385a3a710ea1",
+      "trips": 906,
+      "stops": 21016
     },
     {
       "date": "2026-12-16",
       "file": "20261216.xml",
-      "sha256": "0abe853629d29a09c15dada304b24cb741af2497dd8aec547f8294a996ae0a43",
-      "trips": 905,
-      "stops": 21011
+      "sha256": "d5ac4b57f789a25eb9448e07f469a0a9b62a6a7dc01819c76e9b076163de6c72",
+      "trips": 907,
+      "stops": 21015
     },
     {
       "date": "2026-12-17",
       "file": "20261217.xml",
-      "sha256": "ea131d41a06411a40fb5b9b49185e3476d0117474991da7454b697c79fbe4fba",
-      "trips": 909,
-      "stops": 21026
+      "sha256": "83425c893ed6293cc818e67ca9b92d6f367c18e8e08501741e4e7c243a6b735e",
+      "trips": 912,
+      "stops": 21051
     },
     {
       "date": "2026-12-18",
       "file": "20261218.xml",
-      "sha256": "a65cb06d75ba9f7ab65c1dbda1638b1af3e6fd8ebd6898658b1f90443b3ad8bf",
-      "trips": 934,
-      "stops": 21331
+      "sha256": "f2c234fe3699c64001009f49c20336cdf50b50c09abcc29ca58921ba71ca20a8",
+      "trips": 936,
+      "stops": 21343
     },
     {
       "date": "2026-12-19",
       "file": "20261219.xml",
-      "sha256": "3775c0b1422520fd8f8fc4509a6f6e91fe6f70604af5e0cff87a1fbb8a3a04ff",
-      "trips": 916,
-      "stops": 21007
+      "sha256": "9473a917de9e013f3366612786f8b8b70913b29037dc6fb13b9eaf100c298d98",
+      "trips": 919,
+      "stops": 21026
     },
     {
       "date": "2026-12-20",
       "file": "20261220.xml",
-      "sha256": "ff944b0580d0ab50987184eab63701954970692465e9558a19f131befaf54791",
-      "trips": 924,
-      "stops": 21157
+      "sha256": "f496dc278d7d85b2f272f277494ef5d510e66d442eac471c0ae9146c9a7ff80b",
+      "trips": 926,
+      "stops": 21165
     },
     {
       "date": "2026-12-21",
       "file": "20261221.xml",
-      "sha256": "45470a12b94d9768eec477cbfe6a5799588a834c2fee49bd03839f67f2cf13a0",
-      "trips": 908,
-      "stops": 21071
+      "sha256": "80981ace868e90a3fc27de0a15595cfcb66b72e62a44db294d44d46d4585aa45",
+      "trips": 909,
+      "stops": 21074
     },
     {
       "date": "2026-12-22",
@@ -421,8 +372,57 @@
       "sha256": "689e4e969a5bf5f4fefeedbb14f055ea8c48bf68c928c12279e4d17c865bf741",
       "trips": 910,
       "stops": 21109
+    },
+    {
+      "date": "2027-01-29",
+      "file": "20270129.xml",
+      "sha256": "589e944d755011a0c2aa36883451bd41d0b85f7a2f6056208eec0138f7ce3bbf",
+      "trips": 925,
+      "stops": 21285
+    },
+    {
+      "date": "2027-01-30",
+      "file": "20270130.xml",
+      "sha256": "906ddad67d77d9746bc1e3d3d95c79f239edbed4ea3f2f1b11560d1f192c36ee",
+      "trips": 907,
+      "stops": 20997
+    },
+    {
+      "date": "2027-01-31",
+      "file": "20270131.xml",
+      "sha256": "1960643bf5fe02e214969ec173614d56aa780f014e514784533d72dc4f1d16ce",
+      "trips": 916,
+      "stops": 21108
+    },
+    {
+      "date": "2027-02-01",
+      "file": "20270201.xml",
+      "sha256": "c8abc81557f2dbc9516a380ff1f68fe14bc21745ebbaafbd8693719d35d87a25",
+      "trips": 911,
+      "stops": 21121
+    },
+    {
+      "date": "2027-02-02",
+      "file": "20270202.xml",
+      "sha256": "689e4e969a5bf5f4fefeedbb14f055ea8c48bf68c928c12279e4d17c865bf741",
+      "trips": 910,
+      "stops": 21109
+    },
+    {
+      "date": "2027-02-03",
+      "file": "20270203.xml",
+      "sha256": "689e4e969a5bf5f4fefeedbb14f055ea8c48bf68c928c12279e4d17c865bf741",
+      "trips": 910,
+      "stops": 21109
+    },
+    {
+      "date": "2027-02-04",
+      "file": "20270204.xml",
+      "sha256": "a4e35f87b9cdc541cc1ce7a245f5dd1ea27b4178973a5b40955664b595c7abd4",
+      "trips": 894,
+      "stops": 20862
     }
   ],
-  "pack_sha256": "bfedb9de203f61423854e67f38848385d7568f824b0c8467eee3341c1d01cac5",
-  "pack_bytes": 9982612
+  "pack_sha256": "79160f4637dea91cb144b25376d2562db68bb136aaae4719f0c04756c457357c",
+  "pack_bytes": 9982087
 }
